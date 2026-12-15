@@ -1,0 +1,4 @@
+# R packages for amplicon analysis: dada2 (filtering, denoising, taxonomy),
+# phyloseq (diversity) and ggplot2 (plots). Used by all R steps of Track B.
+channels: [conda-forge, bioconda]
+dependencies: [bioconductor-dada2, bioconductor-phyloseq, r-ggplot2]

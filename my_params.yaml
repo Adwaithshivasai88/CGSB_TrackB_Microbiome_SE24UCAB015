@@ -1,0 +1,2 @@
+reads_dir: "/dgxb_home/mulsf2982/genomics/assignments/microbiome/MiSeq_SOP"
+silva_train_set: "/dgxb_home/mulsf2982/genomics/assignments/microbiome/silva_nr99_v138.1_train_set.fa.gz"

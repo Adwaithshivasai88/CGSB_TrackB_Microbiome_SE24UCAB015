@@ -1,0 +1,9 @@
+.snakemake/
+results/
+results_default/
+results_rarefy4000/
+results_maxee1/
+logs/
+slurm-*.out
+*.RData
+.Rhistory
